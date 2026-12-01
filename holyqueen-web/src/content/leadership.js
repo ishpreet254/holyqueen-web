@@ -26,4 +26,9 @@ export const leadership = [
     phone: "+918971513765",
     photo: "/leadership/anthony-richard-s.jpg",
   },
+  { name: "Shivkumar", role: "Director" },
+  { name: "Sangeeta", role: "Director" },
+  { name: "Prashant Devakumar", role: "Director" },
+  { name: "Arokya Mary", role: "Director" },
+  { name: "Amala Mary", role: "Director" },
 ];
