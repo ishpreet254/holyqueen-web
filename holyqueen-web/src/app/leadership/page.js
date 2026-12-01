@@ -26,7 +26,7 @@ export default function LeadershipPage() {
 
       <section className="section">
         <div className="people-grid">
-          {leadership.map((person) => (
+          {leadership.map((person, index) => (
             <article className="person-card reveal" key={person.name + person.role}>
               {publishPhotos && person.photo ? (
                 <span className="person-photo-frame">
@@ -35,6 +35,7 @@ export default function LeadershipPage() {
                     alt={person.name}
                     width={108}
                     height={108}
+                    priority={index < 4}
                   />
                 </span>
               ) : (
