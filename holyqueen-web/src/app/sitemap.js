@@ -1,6 +1,6 @@
 import { accounts, loans } from "@/content/products";
 
-const BASE = "https://holyqueen.example";
+const BASE = "https://www.holyqueen.co.in";
 
 export default function sitemap() {
   const routes = [

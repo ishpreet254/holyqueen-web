@@ -9,7 +9,7 @@ import ThemeScript from "@/components/global/ThemeScript";
 import { site } from "@/content/site";
 
 export const metadata = {
-  metadataBase: new URL("https://holyqueen.example"),
+  metadataBase: new URL("https://www.holyqueen.co.in"),
   title: {
     default: `${site.legalName} — Mysuru`,
     template: `%s — ${site.shortName}`,

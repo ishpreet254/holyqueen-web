@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const BASE = "https://holyqueen.example";
+const BASE = "https://www.holyqueen.co.in";
 
 export default function Breadcrumbs({ trail = [] }) {
   const schema = {

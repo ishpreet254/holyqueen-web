@@ -32,10 +32,7 @@ export default function ContactForm() {
 
     const encoded = encodeURIComponent(text);
     window.open(`https://wa.me/${site.whatsapp}?text=${encoded}`, "_blank");
-    setTimeout(() => {
-      window.location.href = `sms:${site.phone}?body=${encoded}`;
-    }, 800);
-    setStatus("Opening WhatsApp and SMS — your request is being sent.");
+    setStatus("Opening WhatsApp — send the message to complete your request.");
   };
 
   return (

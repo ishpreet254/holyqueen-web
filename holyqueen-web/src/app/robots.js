@@ -1,6 +1,6 @@
 export default function robots() {
   return {
     rules: [{ userAgent: "*", allow: "/" }],
-    sitemap: "https://holyqueen.example/sitemap.xml",
+    sitemap: "https://www.holyqueen.co.in/sitemap.xml",
   };
 }

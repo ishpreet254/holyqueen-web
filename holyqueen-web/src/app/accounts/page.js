@@ -41,7 +41,7 @@ export default function AccountsPage() {
             ["Transaction volume", "Everyday", "High frequency"],
             ["Rate / charges", "Confirmed at branch", "Confirmed at branch"],
           ]}
-          note="Interest rates, minimum balance and charges are being finalised by the society and will be published here once confirmed."
+          note="Interest rates, minimum balance and charges are confirmed at the branch."
         />
       </section>
 
